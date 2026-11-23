@@ -1,20 +1,16 @@
 {
-  "date": "2026-11-22",
-  "weekend_mode": true,
+  "date": "2026-11-23",
+  "weekend_mode": false,
   "data_health": "healthy",
   "health_warnings": [],
   "risk_regime": "ELEVATED",
   "risk_engine": {
     "crs": 45,
-    "lrs": 5,
-    "mrg": 50.62
+    "lrs": 8,
+    "mrg": 54.0
   },
-  "mrg_change": -5.63,
+  "mrg_change": 3.38,
   "mrg_history": [
-    {
-      "date": "2026-10-24",
-      "mrg": 39.75
-    },
     {
       "date": "2026-10-25",
       "mrg": 39.75
@@ -130,23 +126,27 @@
     {
       "date": "2026-11-22",
       "mrg": 50.62
+    },
+    {
+      "date": "2026-11-23",
+      "mrg": 54.0
     }
   ],
   "overlay": {
-    "exposure_recommendation": 0.5782,
+    "exposure_recommendation": 0.55,
     "bear_regime": true,
     "regime_state": "ELEVATED",
     "overlay_version": "MCG Overlay v2"
   },
   "phase2": {
-    "lpi": 51.0,
+    "lpi": 58.0,
     "lfs": "CLEANSED",
     "institutional_bias": "DISTRIBUTING",
     "liquidity_regime": {
-      "lrs": 5,
+      "lrs": 8,
       "liquidity_stress": false,
       "components": {
-        "oi_compression": 0,
+        "oi_compression": 3,
         "funding_instability": 0,
         "oi_price_divergence": 5,
         "volatility_expansion": 0
@@ -158,13 +158,13 @@
       "flow_acceleration": 959.6
     },
     "derivatives": {
-      "funding": 2e-08,
-      "funding_delta": -1.27e-06,
-      "basis_percent": -0.001990950226244344,
-      "basis_delta": -0.0017334689651583453,
-      "open_interest": 937817580.0,
-      "oi_change": -0.078713415278559,
-      "price_change": -0.1306431309721348
+      "funding": 8.1e-07,
+      "funding_delta": -4.8e-07,
+      "basis_percent": 0.0013167461022699732,
+      "basis_delta": 0.001574227363355972,
+      "open_interest": 847566300.0,
+      "oi_change": -0.16737382780562904,
+      "price_change": -0.11462207472678378
     },
     "liquidity_ok": false,
     "market_structure": "POST_PANIC_RESET",
@@ -177,11 +177,11 @@
   "macro_regime": "REGIME_UNCLEAR",
   "shock": {
     "shock_mode": false,
-    "pct_change_24h": 0.010017029659492438,
-    "intraday_range": 0.009917683925457658
+    "pct_change_24h": 0.012387519484660253,
+    "intraday_range": 0.012235946459480182
   },
   "portfolio_signal": {
-    "btc_allocation_target": "58%",
+    "btc_allocation_target": "55%",
     "risk_level": "Elevated",
     "action_guidance": "Maintain allocation. No aggressive positioning.",
     "structural_regime": "Structural Bear Regime (200DMA Downtrend)",
@@ -190,10 +190,10 @@
   "fear_greed": {
     "value": 11,
     "classification": "extreme_fear",
-    "timestamp": "1795305600",
+    "timestamp": "1795392000",
     "source": "alternative_me"
   },
-  "tactical_bias": "TACTICAL_HOLD",
+  "tactical_bias": "TACTICAL_ADD_STRONG",
   "btc_structure": {
     "above_50dma": "no",
     "above_200dma": "no",
@@ -211,5 +211,5 @@
     "pmi_3m_avg": 53.4,
     "pmi_trend": "FALLING"
   },
-  "pipeline_run": "2026-11-22T13:58:30.842714"
+  "pipeline_run": "2026-11-23T17:15:50.692895"
 }
