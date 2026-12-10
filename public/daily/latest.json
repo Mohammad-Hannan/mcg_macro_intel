@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "weekend_mode": false,
   "data_health": "healthy",
   "health_warnings": [],
@@ -9,12 +9,8 @@
     "lrs": 15,
     "mrg": 75.62
   },
-  "mrg_change": 19.37,
+  "mrg_change": 0.0,
   "mrg_history": [
-    {
-      "date": "2026-11-09",
-      "mrg": 37.5
-    },
     {
       "date": "2026-11-10",
       "mrg": 41.25
@@ -130,6 +126,10 @@
     {
       "date": "2026-12-09",
       "mrg": 75.62
+    },
+    {
+      "date": "2026-12-10",
+      "mrg": 75.62
     }
   ],
   "overlay": {
@@ -158,13 +158,13 @@
       "flow_acceleration": 959.6
     },
     "derivatives": {
-      "funding": -3.362e-05,
-      "funding_delta": -3.491e-05,
-      "basis_percent": 0.001388553489495291,
-      "basis_delta": 0.0016460347505812896,
-      "open_interest": 799338510.0,
-      "oi_change": -0.21475150219062283,
-      "price_change": -0.28918006522858614
+      "funding": -3.651e-05,
+      "funding_delta": -3.7800000000000004e-05,
+      "basis_percent": 6.343970056461333e-05,
+      "basis_delta": 0.00032092096165061204,
+      "open_interest": 777195310.0,
+      "oi_change": -0.23650438200207166,
+      "price_change": -0.323553813583567
     },
     "liquidity_ok": false,
     "market_structure": "POST_PANIC_RESET",
@@ -177,8 +177,8 @@
   "macro_regime": "REGIME_UNCLEAR",
   "shock": {
     "shock_mode": false,
-    "pct_change_24h": 0.05055825181285001,
-    "intraday_range": 0.048125129402016846
+    "pct_change_24h": -0.062238264382134395,
+    "intraday_range": 0.06636895281414666
   },
   "portfolio_signal": {
     "btc_allocation_target": "37%",
@@ -190,7 +190,7 @@
   "fear_greed": {
     "value": 5,
     "classification": "extreme_fear",
-    "timestamp": "1796774400",
+    "timestamp": "1796860800",
     "source": "alternative_me"
   },
   "tactical_bias": "TACTICAL_ADD_STRONG",
@@ -211,5 +211,5 @@
     "pmi_3m_avg": 53.4,
     "pmi_trend": "FALLING"
   },
-  "pipeline_run": "2026-12-09T19:53:57.338909"
+  "pipeline_run": "2026-12-10T21:54:55.742711"
 }
