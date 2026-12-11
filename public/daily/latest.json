@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "weekend_mode": false,
   "data_health": "healthy",
   "health_warnings": [],
@@ -11,10 +11,6 @@
   },
   "mrg_change": 0.0,
   "mrg_history": [
-    {
-      "date": "2026-11-10",
-      "mrg": 41.25
-    },
     {
       "date": "2026-11-11",
       "mrg": 41.25
@@ -130,6 +126,10 @@
     {
       "date": "2026-12-10",
       "mrg": 75.62
+    },
+    {
+      "date": "2026-12-11",
+      "mrg": 75.62
     }
   ],
   "overlay": {
@@ -139,7 +139,7 @@
     "overlay_version": "MCG Overlay v2"
   },
   "phase2": {
-    "lpi": 50.0,
+    "lpi": 44.67,
     "lfs": "CLEANSED",
     "institutional_bias": "DISTRIBUTING",
     "liquidity_regime": {
@@ -158,13 +158,13 @@
       "flow_acceleration": 959.6
     },
     "derivatives": {
-      "funding": -3.651e-05,
-      "funding_delta": -3.7800000000000004e-05,
-      "basis_percent": 6.343970056461333e-05,
-      "basis_delta": 0.00032092096165061204,
-      "open_interest": 777195310.0,
-      "oi_change": -0.23650438200207166,
-      "price_change": -0.323553813583567
+      "funding": -0.00016939,
+      "funding_delta": -0.00017068,
+      "basis_percent": -0.00022449328658171556,
+      "basis_delta": 3.298797450428318e-05,
+      "open_interest": 768606020.0,
+      "oi_change": -0.2449422678106124,
+      "price_change": -0.3309492475825371
     },
     "liquidity_ok": false,
     "market_structure": "POST_PANIC_RESET",
@@ -177,8 +177,8 @@
   "macro_regime": "REGIME_UNCLEAR",
   "shock": {
     "shock_mode": false,
-    "pct_change_24h": -0.062238264382134395,
-    "intraday_range": 0.06636895281414666
+    "pct_change_24h": -0.002715705620380919,
+    "intraday_range": 0.0027231007604208574
   },
   "portfolio_signal": {
     "btc_allocation_target": "37%",
@@ -190,7 +190,7 @@
   "fear_greed": {
     "value": 5,
     "classification": "extreme_fear",
-    "timestamp": "1796860800",
+    "timestamp": "1796947200",
     "source": "alternative_me"
   },
   "tactical_bias": "TACTICAL_ADD_STRONG",
@@ -211,5 +211,5 @@
     "pmi_3m_avg": 53.4,
     "pmi_trend": "FALLING"
   },
-  "pipeline_run": "2026-12-10T21:54:55.742711"
+  "pipeline_run": "2026-12-11T22:48:06.770057"
 }
