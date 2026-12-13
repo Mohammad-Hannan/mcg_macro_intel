@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "weekend_mode": true,
   "data_health": "healthy",
   "health_warnings": [],
@@ -9,12 +9,8 @@
     "lrs": 10,
     "mrg": 68.75
   },
-  "mrg_change": -6.87,
+  "mrg_change": 0.0,
   "mrg_history": [
-    {
-      "date": "2026-11-12",
-      "mrg": 62.5
-    },
     {
       "date": "2026-11-13",
       "mrg": 56.25
@@ -130,6 +126,10 @@
     {
       "date": "2026-12-12",
       "mrg": 68.75
+    },
+    {
+      "date": "2026-12-13",
+      "mrg": 68.75
     }
   ],
   "overlay": {
@@ -139,7 +139,7 @@
     "overlay_version": "MCG Overlay v2"
   },
   "phase2": {
-    "lpi": 48.67,
+    "lpi": 44.33,
     "lfs": "CLEANSED",
     "institutional_bias": "DISTRIBUTING",
     "liquidity_regime": {
@@ -158,13 +158,13 @@
       "flow_acceleration": 959.6
     },
     "derivatives": {
-      "funding": -1.9e-07,
-      "funding_delta": -1.48e-06,
-      "basis_percent": -0.00011487290879091043,
-      "basis_delta": 0.0001426083522950883,
-      "open_interest": 788230500.0,
-      "oi_change": -0.2256637102939851,
-      "price_change": -0.3151141500257481
+      "funding": -4.97e-06,
+      "funding_delta": -6.259999999999999e-06,
+      "basis_percent": -0.0005941089408184111,
+      "basis_delta": -0.0003366276797324124,
+      "open_interest": 770587830.0,
+      "oi_change": -0.24299539135467435,
+      "price_change": -0.3137981346913086
     },
     "liquidity_ok": false,
     "market_structure": "POST_PANIC_RESET",
@@ -177,8 +177,8 @@
   "macro_regime": "REGIME_UNCLEAR",
   "shock": {
     "shock_mode": false,
-    "pct_change_24h": 0.019916914436800118,
-    "intraday_range": 0.01952797738215595
+    "pct_change_24h": 0.007634802521296567,
+    "intraday_range": 0.007576953973992184
   },
   "portfolio_signal": {
     "btc_allocation_target": "43%",
@@ -190,7 +190,7 @@
   "fear_greed": {
     "value": 7,
     "classification": "extreme_fear",
-    "timestamp": "1797033600",
+    "timestamp": "1797120000",
     "source": "alternative_me"
   },
   "tactical_bias": "TACTICAL_HOLD",
@@ -211,5 +211,5 @@
     "pmi_3m_avg": 53.4,
     "pmi_trend": "FALLING"
   },
-  "pipeline_run": "2026-12-12T21:29:42.474626"
+  "pipeline_run": "2026-12-13T20:51:15.632011"
 }
