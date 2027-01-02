@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "weekend_mode": false,
+  "date": "2027-01-02",
+  "weekend_mode": true,
   "data_health": "healthy",
   "health_warnings": [],
   "risk_regime": "ELEVATED",
@@ -9,12 +9,8 @@
     "lrs": 10,
     "mrg": 68.75
   },
-  "mrg_change": -6.87,
+  "mrg_change": 0.0,
   "mrg_history": [
-    {
-      "date": "2026-12-03",
-      "mrg": 54.0
-    },
     {
       "date": "2026-12-04",
       "mrg": 59.62
@@ -130,6 +126,10 @@
     {
       "date": "2027-01-01",
       "mrg": 68.75
+    },
+    {
+      "date": "2027-01-02",
+      "mrg": 68.75
     }
   ],
   "overlay": {
@@ -139,7 +139,7 @@
     "overlay_version": "MCG Overlay v2"
   },
   "phase2": {
-    "lpi": 58.33,
+    "lpi": 51.0,
     "lfs": "CLEANSED",
     "institutional_bias": "DISTRIBUTING",
     "liquidity_regime": {
@@ -158,13 +158,13 @@
       "flow_acceleration": 959.6
     },
     "derivatives": {
-      "funding": 1.47e-06,
-      "funding_delta": 1.7999999999999997e-07,
-      "basis_percent": 1.0148575140050336e-05,
-      "basis_delta": 0.0002676298362260491,
-      "open_interest": 568520130.0,
-      "oi_change": -0.44150122573615047,
-      "price_change": -0.2952451793786119
+      "funding": 5.2e-07,
+      "funding_delta": -7.699999999999999e-07,
+      "basis_percent": -0.0003619254433586681,
+      "basis_delta": -0.00010444418227266937,
+      "open_interest": 560789670.0,
+      "oi_change": -0.4490954202187552,
+      "price_change": -0.3281026491960863
     },
     "liquidity_ok": false,
     "market_structure": "POST_PANIC_RESET",
@@ -177,8 +177,8 @@
   "macro_regime": "REGIME_UNCLEAR",
   "shock": {
     "shock_mode": false,
-    "pct_change_24h": -0.0012647125464864662,
-    "intraday_range": 0.0012663140697783072
+    "pct_change_24h": -0.007859680965875377,
+    "intraday_range": 0.007921944925619985
   },
   "portfolio_signal": {
     "btc_allocation_target": "43%",
@@ -188,12 +188,12 @@
     "overlay_version": "MCG Overlay v2"
   },
   "fear_greed": {
-    "value": 19,
+    "value": 12,
     "classification": "extreme_fear",
-    "timestamp": "1798761600",
+    "timestamp": "1798848000",
     "source": "alternative_me"
   },
-  "tactical_bias": "TACTICAL_ADD",
+  "tactical_bias": "TACTICAL_HOLD",
   "btc_structure": {
     "above_50dma": "no",
     "above_200dma": "no",
@@ -211,5 +211,5 @@
     "pmi_3m_avg": 53.4,
     "pmi_trend": "FALLING"
   },
-  "pipeline_run": "2027-01-01T14:27:05.807910"
+  "pipeline_run": "2027-01-02T12:57:35.873937"
 }
